@@ -2,9 +2,9 @@
 
 There are three ways of running Elm apps:
 
-- Elm.fullscreen
-- Elm.embed
-- Elm.worker
+- `Elm.fullscreen`
+- `Elm.embed`
+- `Elm.worker`
 
 `Elm.fullscreen` and `Elm.embed` will run an Elm application in a given DOM element. `Elm.worker` will create a headless instance of an Elm application.
 
