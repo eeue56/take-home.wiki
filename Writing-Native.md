@@ -120,4 +120,55 @@ Elm.embed(Elm.Main, host);
 
 ```
 
-You would then need to implement a Native module expanding on `Elm.Native.VirtualDom`, providing two core functions - `render` and `updateAndReplace`. Note that these could be overwritten by your module very easily.
+You would then need to implement a Native module expanding on `Elm.Native.VirtualDom`, providing two core functions - `render` and `updateAndReplace`. Note that these could be overwritten by your module very easily. 
+
+#### VirtualDom spec
+
+These functions are pretty losely defined, but the general gist:
+
+- render should take some model (referred to as "scene") and return a "node"
+- updateAndReplace should return a "node"
+- update should take a node, current "scene" and next "scene", and return a node
+
+Sound familiar, right? 
+
+```javascript
+function updateAndReplace(node, curr, next)
+{
+    var newNode = update(node, curr, next);
+    if (newNode !== node)
+    {
+        node.parentNode.replaceChild(newNode, node);
+    }
+    return newNode;
+}
+```
+
+```javascript
+function render(model)
+{
+    update(div, model, model);
+    return div;
+}
+```
+
+```javascript
+
+function update(node, curr, next){
+    return node;
+}
+```
+
+This would allow you to model your application by having the Elm code look something like
+
+```elm
+-- MyApp has native extensions
+-- which implement Elm.Native.VirtualDom
+-- along with the required functions
+import MyApp
+
+-- may need a helper here like from meta-elm
+-- for "converting" the type of objs at runtime
+-- while allowing the type checker to sleep easy
+main = MyApp.run
+```
