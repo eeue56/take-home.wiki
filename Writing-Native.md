@@ -4,7 +4,9 @@ Javascript! Straight up Javascript, wrapped in a framework. It's not type checke
 
 ## What does it look like?
 
-Every Native module has a standard that it needs to follow. First, it must export itself by attaching to the global Elm object. `Native` should attach to `Elm.Native`, non-native should attach to just `Elm`. We must then define our module, by creating an empty object with the attribute `make`. `make` should be a function that takes an instance of the `Elm` object, and returns an object where each property can be accessed through the Elm code.
+For a basic example, check out [how to write your first Native module](https://github.com/NoRedInk/take-home/wiki/Writing-your-first-Elm-Native-module)
+
+Every Native module has a standard that it needs to follow. First, it must export itself by attaching to the global Elm object. `Native` should attach to `Elm.Native`, non-native should attach to just `Elm`. We must then define our module, by creating an empty object with the attribute `make`. `make` should be a function that takes an instance of the `Elm` object, and returns an object where each property can be accessed through the Elm code. 
 
 It should also check to see if the current module is already defined to have a `values` property on the instance of `Elm` passed in. If it does, simply return that instead. These are the values that have been loaded already.
 
