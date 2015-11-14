@@ -64,4 +64,5 @@ Note that Elm modules could have native extensions that overwrite `core` librari
 
 # Now check out:
 
+- [Writing your first Native Module](https://github.com/NoRedInk/take-home/wiki/Writing-your-first-Elm-Native-module)
 - [Running headless Elm](https://github.com/NoRedInk/take-home/wiki/Running-headless-Elm)
