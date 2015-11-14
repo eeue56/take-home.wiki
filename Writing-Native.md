@@ -23,6 +23,6 @@ This can be broken down further, into
 Note that Elm modules could have native extensions that overwrite `core` libraries. This is how some meta-programming in Elm is achievable.
 
 
-Now check out:
+# Now check out:
 
 - [Running headless Elm](https://github.com/NoRedInk/take-home/wiki/Running-headless-Elm)
