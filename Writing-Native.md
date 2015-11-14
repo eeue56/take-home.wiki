@@ -2,6 +2,12 @@
 
 There are three ways of running Elm apps:
 
+- Elm.fullscreen
+- Elm.embed
+- Elm.worker
+
+`Elm.fullscreen` and `Elm.embed` will run an Elm application in a given DOM element. `Elm.worker` will create a headless instance of an Elm application.
+
 ```elm
 Elm.fullscreen = function(module, args)
 {
@@ -65,7 +71,7 @@ if (display !== Display.NONE)
 
 Fortunately, when Elm is run through a worker, ports still work!
 
-```elm
+```javascript
 
 function addReceivers(ports)
 {
@@ -93,5 +99,25 @@ function addReceivers(ports)
 addReceivers(elm.ports);
 ```
 
-which means that whenever we want to run code on startup, we simply make an outgoing port which trigger something else.
+which means that whenever we want to run code on startup, we simply make an outgoing port which trigger something else. 
 
+## Running the Elm runtime
+
+In order to actually run anything, the Elm runtime needs to be called. It's trivial to do this - simply append `Elm.worker(Elm.Main);` to `elm.js`, where `Elm.Main` is the name of your application file containing the ports
+
+
+## Other ways
+
+If you really wanted to, you could create a `document` global object, then create an Elm application like so
+
+```javascript
+
+var host = {
+    tagName: 'div'
+};
+
+Elm.embed(Elm.Main, host);
+
+```
+
+You would then need to implement a Native module expanding on `Elm.Native.VirtualDom`, providing two core functions - `render` and `updateAndReplace`. Note that these could be overwritten by your module very easily.
