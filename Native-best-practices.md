@@ -33,6 +33,18 @@ select : String -> Node
 
 The problem comes from the fact that `document.querySelector` returns null when it fails to find anything. Elm won't complain, as the Elm code will wrap the `null` with the type `Node`. The problem will come when you then try to use a `Node` in another function. You will get a `null` error.
 
+```elm
+
+-- no error here
+nullNode : Node
+nullNode = select "doesntexist"
+
+-- this is die, and introduce a runtime exception
+-- causing the runtime to die
+content = getAttribute "content" nullNode
+
+```
+
 Instead, check for `null` and return a maybe.
 
 ```javascript
