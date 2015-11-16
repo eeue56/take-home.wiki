@@ -14,7 +14,7 @@ The following function is fine, as the Elm code guarantees that the function wil
 
 ```javascript
 var add = function(n){
-  return n * n;
+  return n + n;
 }; 
 ```
 
@@ -29,6 +29,19 @@ add : a -> a
 ```
 
 It will work fine for `Int`, `String`, `Float`, etc. But as soon as it's given any other type for which there is no `+` defined in Javascript, it will crash.
+
+```elm
+
+-- this will work fine
+four = add 2
+
+-- this too
+nana = add "na"
+
+-- this will kill the type system at _runtime_
+oops = add Nothing
+
+```
 
 ### Kill null errors before they become errors
 
