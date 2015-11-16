@@ -5,7 +5,10 @@ Native is dangerous. It can introduce runtime exceptions into your code. For tha
 
 ## Defensive programming
 
-As a rule, always make sure that your function will succeed for a given object. Input types from Elm are compile-time checked, outputs from Native code is not.
+
+### Use the least abstract type signature possible
+
+Input types from Elm are compile-time checked, outputs from Native code is not. As a rule, always make sure that your function will return the same type for a given object.
 
 The following function is fine, as the Elm code guarantees that the function will only receive an int.
 
@@ -20,6 +23,16 @@ add : Int -> Int
 ```
 
 The following function is not
+
+```elm
+add : a -> a
+```
+
+It will work fine for `Int`, `String`, `Float`, etc. But as soon as it's given any other type for which there is no `+` defined in Javascript, it will crash.
+
+### Kill null errors before they become errors
+
+The following function is not okay
 
 ```javascript
 var select = function(query) {
@@ -39,7 +52,7 @@ The problem comes from the fact that `document.querySelector` returns null when 
 nullNode : Node
 nullNode = select "doesntexist"
 
--- this is die, and introduce a runtime exception
+-- this will die, and introduce a runtime exception
 -- causing the runtime to die
 content = getAttribute "content" nullNode
 
