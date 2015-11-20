@@ -105,3 +105,21 @@ activeElement : () -> QueryNode
 activeElement =
     Native.Query.activeElement
 ```
+
+## Always import Native modules last
+
+Don't do
+
+```elm
+import Native.MyNative
+import MyOther
+```
+
+do 
+
+```elm
+import MyOther
+import Native.MyNative
+```
+
+The reason here is that occasionally, in some cases, if you use the incorrect import order, it will cause Elm to crash at runtime (albeit in a vocal way)
