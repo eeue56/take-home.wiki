@@ -26,6 +26,14 @@ nothing === { ctor: 'Nothing' };
 
 If a type constructor takes a parameter, these are stored within `_n` values of the object.
 
+# Lists
+
+Lists have the ctor `::` except for head which has the ctor `[]`.
+
+# Tuples
+
+Tuples have the ctor `_TupleN`, where `N` is the size of the tuple.
+
 # Records
 
 Javascript objects, no `ctor`
