@@ -118,4 +118,4 @@ import MyOther
 import Native.MyNative
 ```
 
-The reason here is that occasionally, in some cases, if you use the incorrect import order, it will cause Elm to crash at runtime (albeit in a vocal way)
+The reason here is that occasionally, in some cases, if you use the incorrect import order, it will cause Elm to crash at runtime (albeit in a vocal way). We're currently unable to figure out why this happens, but it happens in this case [here](https://github.com/NoRedInk/take-home/tree/ad02bc60383303cfabb123c3d923a38a2ff926fd)
