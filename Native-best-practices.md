@@ -88,20 +88,12 @@ select : String -> Maybe Node
 
 # Conventions
 
-## Denote impure functions with `()`
+## Denote impure functions with `Task`
 
-There's no real way outside of `Tasks` to signify when a function is impure in Elm. Using units `()` to signify when a function should run and do something with a side effect allows people to easily identify side effects. There are two main benefits of this approach. Firstly, it prevents the storage of multiple items in `Task`s when the operations aren't `async`. Secondly, it prevents things being used as a value - it forces a reevaluation each time.
-
-```javascript
-var activeElement = function activeElement() {
-    return function(){
-        return document.activeElement;
-    };
-};
-```
+There's no real way outside of `Tasks` to signify when a function is impure in Elm. Using units `()` to signify when a function should run and do something with a side effect allows people to easily identify side effects. 
 
 ```elm
-activeElement : () -> QueryNode
+activeElement : () -> Task x QueryNode
 activeElement =
     Native.Query.activeElement
 ```
