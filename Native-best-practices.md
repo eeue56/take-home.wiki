@@ -88,6 +88,10 @@ select : String -> Maybe Node
 
 # Conventions
 
+## Use always to ensure that your `Tasks` are wrapped appropriately.
+
+See https://github.com/elm-lang/core/issues/453#issuecomment-161050745
+
 ## Denote impure functions with `Task`
 
 There's no real way outside of `Tasks` to signify when a function is impure in Elm. Using units `()` to signify when a function should run and do something with a side effect allows people to easily identify side effects. 
