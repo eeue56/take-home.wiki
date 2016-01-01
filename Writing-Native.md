@@ -2,6 +2,10 @@
 
 Javascript! Straight up Javascript, wrapped in a framework. It's not type checked, it runs on a Javascript engine just like JQuery. It doesn't even have to be Javascript, it can be a compile-to-Javascript language, as long as the compile step takes place before Elm's compile step.
 
+# Should I be writing Native?
+
+If possible, avoid writing Native. See these two threads [here](https://groups.google.com/forum/#!topic/elm-discuss/DPuUPv72abc) and [here](https://groups.google.com/forum/#!topic/elm-dev/1JW6wknkDIo) for further information.
+
 ## What does it look like?
 
 For a basic example, check out [how to write your first Native module](https://github.com/NoRedInk/take-home/wiki/Writing-your-first-Elm-Native-module)
