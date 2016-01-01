@@ -1,3 +1,7 @@
+# Pre-warning
+
+Write as much as your code as possible in Elm. Elm is safe. Javascript, and therefore Native, is not. Introducing Native code can make your application much harder to debug and rely on. One of the things we love about Elm is that if it compiles, we're pretty sure we won't get runtime errors. Native modules can and will introduce runtime errors. 
+
 # Boilerplate
 
 Every Native module has some boilerplate attached. Below is an annotated example.
