@@ -106,7 +106,7 @@ To see it practice, simply copy the bit below into `src/Main.elm`
 ```elm
 module Main where
 
-import MyModule
+import MyModule exposing (addOne)
 import Graphics.Element exposing (show)
 
 main = show <| addOne 5
