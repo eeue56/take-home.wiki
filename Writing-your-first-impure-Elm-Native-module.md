@@ -23,7 +23,7 @@ getRandom = Native.MyModule.getRandom
 Now, let's actually implement the Native side -
 
 ```javascript
-var addOne = function(Task){
+var getRandom = function(Task){
   return function() {
     return Task.asyncFunction(function(callback){
       return callback(Task.succeed(Math.getRandom()));
