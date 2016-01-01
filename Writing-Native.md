@@ -56,11 +56,11 @@ There can be considered two parts to Elm:
 
 This can be broken down further, into
 
-- The Elm runtime
+- The Elm runtime/core
     - Provided by the `core` library for elm
     - Contains a standard set of modules which are included in every Elm project
     - Also provides bootstrapping and setup for the framework
-- Elm modules
+- Extra Elm modules
     - Anything that isn't part of `core`
 
 Note that Elm modules could have native extensions that overwrite `core` libraries. This is how some meta-programming in Elm is achievable.
