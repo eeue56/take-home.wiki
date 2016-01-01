@@ -70,7 +70,7 @@ import Native.MyModule
 
 -- this will be our function which returns a number plus one
 addOne : Int -> Int
-addOne = Native.MyModule.getRandom
+addOne = Native.MyModule.addOne
 ```
 
 Now, let's actually implement the Native side -
