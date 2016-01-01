@@ -1,10 +1,10 @@
-# What is Elm Native?
+## What is Elm Native?
 
 Javascript! Straight up Javascript, wrapped in a framework. It's not type checked, it runs on a Javascript engine just like JQuery. It doesn't even have to be Javascript, it can be a compile-to-Javascript language, as long as the compile step takes place before Elm's compile step.
 
-# Should I be writing Native?
+## Should I be writing Native?
 
-If possible, avoid writing Native. See these two threads [here](https://groups.google.com/forum/#!topic/elm-discuss/DPuUPv72abc) and [here](https://groups.google.com/forum/#!topic/elm-dev/1JW6wknkDIo) for further information.
+Elm's Native API is undocumented on purpose and subject to change. If possible, avoid writing Native. See these two threads [here](https://groups.google.com/forum/#!topic/elm-discuss/DPuUPv72abc) and [here](https://groups.google.com/forum/#!topic/elm-dev/1JW6wknkDIo) for further information. The information in this wiki should come with that warning in mind. It may be very quickly out of date.
 
 ## What does it look like?
 
