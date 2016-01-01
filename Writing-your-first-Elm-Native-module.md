@@ -61,25 +61,23 @@ Let's make a Native module that allows you to get a random number without needin
 To begin, let's define our Elm code. Below is the file `src/MyModule.elm`
 
 ```elm
-module MyModule (getRandom) where
+module MyModule (addOne) where
 
 -- imports are weird for Native modules
 -- You import them as you would normal modules
 -- but you can't alias them nor expose stuff from them
 import Native.MyModule 
 
--- this will be our function which gets a random number
--- It will just take a `()`. This is to signify that it 
--- is impure
-getRandom : () -> Float
-getRandom = Native.MyModule
+-- this will be our function which returns a number plus one
+addOne : Int -> Int
+addOne = Native.MyModule.getRandom
 ```
 
 Now, let's actually implement the Native side -
 
 ```javascript
-var getRandom = function() {
-  return Math.random()
+var addOne = function(a) {
+  return a + 1;
 };
 
 var make = function make(elm) {
@@ -89,7 +87,7 @@ var make = function make(elm) {
     if (elm.Native.MyModule.values) return elm.Native.MyModule.values;
 
     return {
-        'getRandom': getRandom
+        'addOne': addOne
     };
 };
 
@@ -107,5 +105,5 @@ module Main where
 import MyModule
 import Graphics.Element exposing (show)
 
-main = show <| getRandom ()
+main = show <| addOne 5
 ```
