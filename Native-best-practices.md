@@ -94,10 +94,10 @@ See https://github.com/elm-lang/core/issues/453#issuecomment-161050745
 
 ## Denote impure functions with `Task`
 
-There's no real way outside of `Tasks` to signify when a function is impure in Elm. Using units `()` to signify when a function should run and do something with a side effect allows people to easily identify side effects. 
+There's no real way outside of `Tasks` to signify when a function is impure in Elm. So, let's use `Task` everywhere! 
 
 ```elm
-activeElement : () -> Task x QueryNode
+activeElement : Task x QueryNode
 activeElement =
     Native.Query.activeElement
 ```
