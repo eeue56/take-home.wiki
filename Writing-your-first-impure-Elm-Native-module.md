@@ -18,7 +18,7 @@ To begin, let's define our Elm code. Below is the file `src/MyModule.elm`
 module MyModule (getRandom) where
 
 -- this will be our function which returns a random number
-getRandom : () -> Task x Float
+getRandom : Task x Float
 getRandom = Native.MyModule.getRandom
 ```
 
