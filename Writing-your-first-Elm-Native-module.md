@@ -28,7 +28,7 @@ var make = function make(elm) {
     if (elm.Native.MyModule.values) return elm.Native.MyModule.values;
 
     // return the object of your module's stuff!
-    return {};
+    return elm.Native.MyModule.values = {};
 };
 
 // setup code for MyModule
@@ -92,7 +92,7 @@ var make = function make(elm) {
 
     if (elm.Native.MyModule.values) return elm.Native.MyModule.values;
 
-    return {
+    return elm.Native.MyModule.values = {
         'addOne': addOne
     };
 };
