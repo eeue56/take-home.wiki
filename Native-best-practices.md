@@ -5,6 +5,11 @@ Native is dangerous. It can introduce runtime exceptions into your code. For tha
 
 ## Defensive programming
 
+### Always use Decoders and Encoders!
+
+You can bring things in from Native as `Json.Value`. This is better than bringing them in without
+
+TODO: expand with examples
 
 ### Use the least abstract type signature possible
 
