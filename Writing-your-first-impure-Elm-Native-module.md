@@ -39,7 +39,7 @@ var make = function make(elm) {
 
     if (elm.Native.MyModule.values) return elm.Native.MyModule.values;
 
-    var Task = Elm.Native.Task.make(localRuntime);
+    var Task = Elm.Native.Task.make(elm);
 
     return {
         'getRandom': getRandom(Task)
