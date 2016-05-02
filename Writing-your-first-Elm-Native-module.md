@@ -7,7 +7,7 @@ Make sure to read [this](https://github.com/NoRedInk/take-home/wiki/Writing-Nati
 
 # Post-pre-warning: You're probably lost! 
 
-If you are considering writing a Native module, take a step back, and ask yourself if you should be. Native modules are an implementation detail, and subject to change at any moment in any form. Do you have a valid use case where you couldn't communicate to your JS through a port?
+If you are considering writing a Native module, take a step back, and ask yourself if you should be. Native modules are an implementation detail, and subject to change at any moment in any form. Do you have a valid use case where you couldn't communicate to your JS through a port? Are you willing to make extra work for yourself?
 
 # Boilerplate
 
