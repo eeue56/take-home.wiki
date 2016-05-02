@@ -4,6 +4,11 @@ Write as much as your code as possible in Elm. Elm is safe. Javascript, and ther
 
 Make sure to read [this](https://github.com/NoRedInk/take-home/wiki/Writing-Native#should-i-be-writing-native) first.
 
+
+# Post-pre-warning: You're probably lost! 
+
+If you are considering writing a Native module, take a step back, and ask yourself if you should be. Native modules are an implementation detail, and subject to change at any moment in any form. Do you have a valid use case where you couldn't communicate to your JS through a port?
+
 # Boilerplate
 
 Every Native module has some boilerplate attached. Below is an annotated example.
