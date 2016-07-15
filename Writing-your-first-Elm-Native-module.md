@@ -67,7 +67,7 @@ notice the `"native-modules": true,` line. Without this, you will not be able to
 
 # Getting started
 
-Let's make a Native module that allows you to get a random number without needing a seed.
+Let's make a Native module that allows you to increment a number in the Javascript side.
 
 To begin, let's define our Elm code. Below is the file `src/MyModule.elm`
 
