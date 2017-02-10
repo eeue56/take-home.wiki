@@ -32,7 +32,16 @@ Lists have the ctor `::` except for head which has the ctor `[]`.
 
 # Tuples
 
-Tuples have the ctor `_TupleN`, where `N` is the size of the tuple.
+Tuples have the ctor `_TupleN`, where `N` is the size of the tuple. 
+
+E.g `(1, 2)` becomes
+
+```
+{ ctor: "_Tuple2"
+, _0: 1
+, _1: 2
+}
+```
 
 # Records
 
