@@ -4,6 +4,8 @@ Write as much as your code as possible in Elm. Elm is safe. Javascript, and ther
 
 Make sure to read [this](https://github.com/NoRedInk/take-home/wiki/Writing-Native#should-i-be-writing-native) first.
 
+See [this](https://groups.google.com/forum/?utm_medium=email&utm_source=footer#!searchin/elm-dev/kernel%7Csort:relevance/elm-dev/bAHD_8PbgKE/X-z67wTdCAAJ) for updated info for 0.18 onwards.
+
 # Boilerplate
 
 Follow the example [here](https://github.com/NoRedInk/take-home/wiki/Writing-your-first-Elm-Native-module)
