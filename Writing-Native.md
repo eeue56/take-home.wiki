@@ -4,7 +4,7 @@ Javascript! Straight up Javascript, wrapped in a framework. It's not type checke
 
 ## Should I be writing Native?
 
-Elm's Native API is undocumented on purpose and subject to change. If possible, avoid writing Native. See these two threads [here](https://groups.google.com/forum/#!topic/elm-discuss/DPuUPv72abc) and [here](https://groups.google.com/forum/#!topic/elm-dev/1JW6wknkDIo) for further information. The information in this wiki should come with that warning in mind. It may be very quickly out of date.
+The way that Native works in is undocumented on purpose and subject to change. If possible, avoid writing Native. See these two threads [here](https://groups.google.com/forum/#!topic/elm-discuss/DPuUPv72abc) and [here](https://groups.google.com/forum/#!topic/elm-dev/1JW6wknkDIo) for further information. The information in this wiki should come with that warning in mind. It _will_ be very quickly out of date. Native is _not_ an API - there is no guarantee that any of the behaviour described remains in any version.
 
 ## What does it look like?
 
